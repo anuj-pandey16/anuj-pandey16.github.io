@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anuj's Portfolio</title>
+    <link rel="icon" type="image/png" sizes="512x512" href="assets/logo-symbol-purple-round-favicon.png?v=20260526-large-symbol">
+    <link href="https://fonts.googleapis.com/css2?family=Anton&family=Orbitron:wght@400;600;700&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css?v=20260526-favicon-round">
+</head>
+<body>
+    <div id="intro-screen" class="intro-screen" aria-hidden="true">
+        <div class="intro-name intro-name-master" aria-label="ANUJ PANDEY"></div>
+
+        <div class="intro-curtain" aria-hidden="true">
+            <span style="--strip-index: 0"></span>
+            <span style="--strip-index: 1"></span>
+            <span style="--strip-index: 2"></span>
+            <span style="--strip-index: 3"></span>
+            <span style="--strip-index: 4"></span>
+            <span style="--strip-index: 5"></span>
+            <span style="--strip-index: 6"></span>
+            <span style="--strip-index: 7"></span>
+            <span style="--strip-index: 8"></span>
+            <span style="--strip-index: 9"></span>
+        </div>
+    </div>
+
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+    <canvas id="matrixCanvas" aria-hidden="true"></canvas>
+    <header class="navbar">
+        <div class="nav-container">
+            <a class="logo" href="#hero" aria-label="OrynoxSec home">
+                <img class="logo-mark" src="assets/logo-symbol-purple-transparent-large.png" alt="" aria-hidden="true">
+                <span class="logo-text"><span class="logo-primary">ORYNOX</span><span class="logo-secondary">SEC</span></span>
+            </a>
+
+            <button
+                class="nav-toggle"
+                type="button"
+                aria-expanded="false"
+                aria-controls="primary-nav"
+                aria-label="Open navigation menu"
+            >
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <nav id="primary-nav" class="nav-links" aria-label="Primary">
+                <a href="#about">About</a>
+                <a href="#skills">Skills</a>
+                <a href="#projects">Projects</a>
+                <a href="#certifications">Certifications</a>
+                <a href="#contact">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main-content" tabindex="-1" aria-label="Portfolio content">
+        <section id="hero" class="hero" aria-labelledby="hero-title">
+            <div class="hero-content">
+                <div class="hero-main">
+                    <h1 id="hero-title" class="hero-title">
+                        <span class="hero-line hero-line-primary">SECURITY</span>
+                        <span class="hero-line hero-line-secondary">ANALYST</span>
+                    </h1>
+
+                    <p class="hero-subtitle hero-copy">
+                        Hi! I'm <strong>ANUJ</strong>. A Cybersecurity Enthusiast with 1+ years
+                        of experience in Securing Digital Infrastructure.
+                    </p>
+
+                    <a class="cta-btn" href="#contact" data-label="LET'S TALK">LET'S TALK</a>
+
+                    <p class="hero-status">
+                        <span class="hero-status-dot" aria-hidden="true"></span>
+                        Available for full-time opportunities
+                    </p>
+                </div>
+
+                <aside class="hero-stats" aria-label="Professional highlights">
+                    <div class="hero-stat">
+                        <span class="hero-stat-value">1+</span>
+                        <span class="hero-stat-label">Years of Experience</span>
+                    </div>
+                    <div class="hero-stat">
+                        <span class="hero-stat-value">5+</span>
+                        <span class="hero-stat-label">Completed Projects</span>
+                    </div>
+                    <div class="hero-stat">
+                        <span class="hero-stat-value">15+</span>
+                        <span class="hero-stat-label">Rooms Solved</span>
+                    </div>
+                </aside>
+            </div>
+
+            <div class="hero-chevron" aria-hidden="true">
+                <svg class="hero-chevron-art" viewBox="0 0 260 150" role="presentation">
+                    <path
+                        class="hero-chevron-sweep hero-chevron-sweep-primary"
+                        d="M72 50 L130 76 L188 50 L188 67 L130 94 L72 67 Z"
+                    ></path>
+                    <path
+                        class="hero-chevron-sweep hero-chevron-sweep-secondary"
+                        d="M92 56 L130 73 L168 56 L168 68 L130 86 L92 68 Z"
+                    ></path>
+                </svg>
+            </div>
+        </section>
+
+        <section id="about" class="about section section-light">
+            <h2 class="section-title">// About_Me</h2>
+
+            <div class="about-container">
+                <div class="about-image">
+                    <canvas class="about-particle-canvas" aria-hidden="true"></canvas>
+                    <img src="assets/about.jpg" alt="Cyberpunk Hacker">
+                </div>
+
+                <div class="about-content">
+                    <h3>Securing the digital frontier.</h3>
+                    <p>
+                        I am a passionate cybersecurity specialist focusing on offensive security,
+                        threat intelligence, and secure architecture. I believe that to build
+                        unbreakable systems, you must first understand exactly how they break.
+                    </p>
+
+                    <div class="terminal-box">
+                        <p>&gt; root@orynoxsec:~$ whoami</p>
+                        <p>Cybersecurity Analyst &amp; Reverse Engineer</p>
+                        <p>&gt; root@orynoxsec:~$ cat mission.txt</p>
+                        <p>"Detecting THREATS before they become BREACHES"</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="skills" class="skills section section-dark">
+            <h2 class="section-title">// Combat_Skills</h2>
+
+            <div class="skills-grid">
+                <article class="skill-card" tabindex="0" role="button" aria-pressed="false">
+                    <div class="skill-card-inner">
+                        <div class="skill-card-face skill-card-front">
+                            <h3>SIEM Monitoring</h3>
+                            <span>88%</span>
+                            <div class="progress-bar"></div>
+                        </div>
+                        <div class="skill-card-face skill-card-back">
+                            <h3>SIEM Monitoring</h3>
+                            <p>Tracking alerts, correlating logs, and spotting suspicious activity across endpoint, network, and identity sources.</p>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="skill-card" tabindex="0" role="button" aria-pressed="false">
+                    <div class="skill-card-inner">
+                        <div class="skill-card-face skill-card-front">
+                            <h3>Incident Response</h3>
+                            <span>86%</span>
+                            <div class="progress-bar"></div>
+                        </div>
+                        <div class="skill-card-face skill-card-back">
+                            <h3>Incident Response</h3>
+                            <p>Triaging alerts, collecting evidence, containing threats, escalating cases, and documenting response actions.</p>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="skill-card" tabindex="0" role="button" aria-pressed="false">
+                    <div class="skill-card-inner">
+                        <div class="skill-card-face skill-card-front">
+                            <h3>Log Analysis</h3>
+                            <span>90%</span>
+                            <div class="progress-bar"></div>
+                        </div>
+                        <div class="skill-card-face skill-card-back">
+                            <h3>Log Analysis</h3>
+                            <p>Reading authentication, firewall, DNS, proxy, Windows event, and endpoint logs to trace suspicious behavior.</p>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="skill-card" tabindex="0" role="button" aria-pressed="false">
+                    <div class="skill-card-inner">
+                        <div class="skill-card-face skill-card-front">
+                            <h3>Threat Hunting</h3>
+                            <span>84%</span>
+                            <div class="progress-bar"></div>
+                        </div>
+                        <div class="skill-card-face skill-card-back">
+                            <h3>Threat Hunting</h3>
+                            <p>Proactively searching for persistence, lateral movement, command-and-control, and abnormal attacker behavior.</p>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="skill-card" tabindex="0" role="button" aria-pressed="false">
+                    <div class="skill-card-inner">
+                        <div class="skill-card-face skill-card-front">
+                            <h3>Network Traffic Analysis</h3>
+                            <span>87%</span>
+                            <div class="progress-bar"></div>
+                        </div>
+                        <div class="skill-card-face skill-card-back">
+                            <h3>Network Traffic Analysis</h3>
+                            <p>Investigating PCAPs, protocols, DNS, HTTP traffic, and unusual connections with tools like Wireshark.</p>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="skill-card" tabindex="0" role="button" aria-pressed="false">
+                    <div class="skill-card-inner">
+                        <div class="skill-card-face skill-card-front">
+                            <h3>Malware Triage</h3>
+                            <span>80%</span>
+                            <div class="progress-bar"></div>
+                        </div>
+                        <div class="skill-card-face skill-card-back">
+                            <h3>Malware Triage</h3>
+                            <p>Reviewing suspicious files, hashes, sandbox output, behavior, persistence, and quick indicators of compromise.</p>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="skill-card" tabindex="0" role="button" aria-pressed="false">
+                    <div class="skill-card-inner">
+                        <div class="skill-card-face skill-card-front">
+                            <h3>Network Security</h3>
+                            <span>90%</span>
+                            <div class="progress-bar"></div>
+                        </div>
+                        <div class="skill-card-face skill-card-back">
+                            <h3>Network Security</h3>
+                            <p>Protecting networks by understanding traffic, firewalls, protocols, and defensive monitoring.</p>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="skill-card" tabindex="0" role="button" aria-pressed="false">
+                    <div class="skill-card-inner">
+                        <div class="skill-card-face skill-card-front">
+                            <h3>Cryptography</h3>
+                            <span>80%</span>
+                            <div class="progress-bar"></div>
+                        </div>
+                        <div class="skill-card-face skill-card-back">
+                            <h3>Cryptography</h3>
+                            <p>Working with encryption, hashing, keys, and secure data handling to protect sensitive information.</p>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="skill-card" tabindex="0" role="button" aria-pressed="false">
+                    <div class="skill-card-inner">
+                        <div class="skill-card-face skill-card-front">
+                            <h3>Malware Analysis</h3>
+                            <span>75%</span>
+                            <div class="progress-bar"></div>
+                        </div>
+                        <div class="skill-card-face skill-card-back">
+                            <h3>Malware Analysis</h3>
+                            <p>Studying suspicious files and behavior to understand payloads, persistence, and indicators of compromise.</p>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="skill-card" tabindex="0" role="button" aria-pressed="false">
+                    <div class="skill-card-inner">
+                        <div class="skill-card-face skill-card-front">
+                            <h3>OSINT</h3>
+                            <span>92%</span>
+                            <div class="progress-bar"></div>
+                        </div>
+                        <div class="skill-card-face skill-card-back">
+                            <h3>OSINT</h3>
+                            <p>Collecting and analyzing public information to support investigations, attribution, and threat research.</p>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="skill-card" tabindex="0" role="button" aria-pressed="false">
+                    <div class="skill-card-inner">
+                        <div class="skill-card-face skill-card-front">
+                            <h3>Web App Security</h3>
+                            <span>86%</span>
+                            <div class="progress-bar"></div>
+                        </div>
+                        <div class="skill-card-face skill-card-back">
+                            <h3>Web App Security</h3>
+                            <p>Finding and fixing web risks across authentication, input validation, sessions, and application logic.</p>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section id="projects" class="projects section section-light">
+            <h2 class="section-title">// Deployed_Operations</h2>
+
+            <div class="projects-grid">
+                <article class="project-card">
+                    <h3>SOC Lab</h3>
+                    <p>Security operations lab for alert triage, log analysis, and incident investigation workflows.</p>
+
+                    <div class="tags">
+                        <span>SIEM</span>
+                        <span>Detection</span>
+                        <span>Log Analysis</span>
+                    </div>
+
+                    <div class="project-buttons">
+                        <button type="button" aria-label="View demo for SOC Lab coming soon" disabled>View Demo (Coming soon)</button>
+                        <button type="button" aria-label="View source for SOC Lab coming soon" disabled>Source (Coming soon)</button>
+                    </div>
+                </article>
+
+                <article class="project-card">
+                    <h3>Firewall Lab</h3>
+                    <p>Firewall configuration lab focused on traffic filtering, rule testing, and network segmentation.</p>
+
+                    <div class="tags">
+                        <span>Firewall</span>
+                        <span>Networking</span>
+                        <span>Access Control</span>
+                    </div>
+
+                    <div class="project-buttons">
+                        <button type="button" aria-label="View demo for Firewall Lab coming soon" disabled>View Demo (Coming soon)</button>
+                        <button type="button" aria-label="View source for Firewall Lab coming soon" disabled>Source (Coming soon)</button>
+                    </div>
+                </article>
+
+                <article class="project-card">
+                    <h3>ThreatHunter <span class="project-status-progress">(In Progress)</span></h3>
+                    <p>AI-powered anomaly detection using PCAP analysis.</p>
+
+                    <div class="tags">
+                        <span>Go</span>
+                        <span>TensorFlow</span>
+                        <span>Zeek</span>
+                    </div>
+
+                    <div class="project-buttons">
+                        <button type="button" aria-label="View demo for ThreatHunter coming soon" disabled>View Demo (Coming soon)</button>
+                        <button type="button" aria-label="View source for ThreatHunter coming soon" disabled>Source (Coming soon)</button>
+                    </div>
+                </article>
+
+                <article class="project-card">
+                    <h3>PhishGuard <span class="project-status-progress">(In Progress)</span></h3>
+                    <p>Browser extension for phishing detection.</p>
+
+                    <div class="tags">
+                        <span>TypeScript</span>
+                        <span>WASM</span>
+                        <span>AI/ML</span>
+                    </div>
+
+                    <div class="project-buttons">
+                        <button type="button" aria-label="View demo for PhishGuard coming soon" disabled>View Demo (Coming soon)</button>
+                        <button type="button" aria-label="View source for PhishGuard coming soon" disabled>Source (Coming soon)</button>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section id="certifications" class="certifications section section-dark">
+            <h2 class="section-title">// Credentials</h2>
+
+            <div class="cert-grid">
+                <div class="cert-card">
+                    <h3>Certified in Cybersecurity</h3>
+                    <p>ISC2</p>
+                </div>
+
+                <div class="cert-card">
+                    <h3>Blue Team Junior Analyst</h3>
+                    <p>Security Blue Team</p>
+                </div>
+
+                <div class="cert-card">
+                    <h3>Certified Ethical Hacker</h3>
+                    <p>EC-Council<br><span class="cert-status-progress">certification in progress</span></p>
+                </div>
+
+                <div class="cert-card">
+                    <h3>Security+</h3>
+                    <p>CompTIA<br><span class="cert-status-progress">certification in progress</span></p>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="contact section section-light">
+            <h2 class="section-title">// Secure_Channel</h2>
+
+            <div class="contact-container">
+                <div class="contact-info">
+                    <h3>Open Secure Channel</h3>
+                    <p>Reach out for SOC roles, cybersecurity projects, collaborations, or security-focused opportunities.</p>
+
+                    <div class="contact-status-grid" aria-label="Availability status">
+                        <div class="contact-status-item">
+                            <span>Status:</span>
+                            <strong class="status-available">Available</strong>
+                        </div>
+                        <div class="contact-status-item">
+                            <span>Focus:</span>
+                            <strong class="status-focus">SOC / Reverse Engineering</strong>
+                        </div>
+                        <div class="contact-status-item">
+                            <span>Mode:</span>
+                            <strong>Full-time / Internship</strong>
+                        </div>
+                        <div class="contact-status-item">
+                            <span>Response:</span>
+                            <strong>24-48 hours</strong>
+                        </div>
+                    </div>
+
+                    <ul class="contact-links">
+                        <li>
+                            <span>Email</span>
+                            <a href="mailto:pandeyanuj6737@gmail.com" aria-label="Send email to pandeyanuj6737 at gmail dot com">
+                                <span class="contact-link-url">pandeyanuj6737@gmail.com</span>
+                                <span class="contact-link-action"><canvas class="contact-action-canvas" aria-hidden="true"></canvas><span class="contact-action-text">Click me</span></span>
+                            </a>
+                        </li>
+                        <li>
+                            <span>GitHub</span>
+                            <a href="https://github.com/anuj-pandey16" target="_blank" rel="noopener noreferrer" aria-label="Open GitHub profile in a new tab">
+                                <span class="contact-link-url">github.com/anuj-pandey16</span>
+                                <span class="contact-link-action"><canvas class="contact-action-canvas" aria-hidden="true"></canvas><span class="contact-action-text">Click me</span></span>
+                            </a>
+                        </li>
+                        <li>
+                            <span>LinkedIn</span>
+                            <a href="https://www.linkedin.com/in/anuj-pandey1610/" target="_blank" rel="noopener noreferrer" aria-label="Open LinkedIn profile in a new tab">
+                                <span class="contact-link-url">linkedin.com/in/anuj-pandey1610/</span>
+                                <span class="contact-link-action"><canvas class="contact-action-canvas" aria-hidden="true"></canvas><span class="contact-action-text">Click me</span></span>
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+
+                <form class="contact-form" id="contact-form" aria-label="Contact form" data-recipient="pandeyanuj6737@gmail.com">
+                    <label for="name">Identity</label>
+                    <input id="name" name="name" type="text" placeholder="Your name" autocomplete="name" required>
+
+                    <label for="email">Return Address</label>
+                    <input id="email" name="email" type="email" placeholder="you@example.com" autocomplete="email" required>
+
+                    <label for="message">Payload</label>
+                    <textarea id="message" name="message" placeholder="Tell me what you want to build, secure, or investigate." rows="5" required></textarea>
+
+                    <button type="submit">Transmit Message</button>
+                    <p class="contact-form-status" aria-live="polite"></p>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2026 ORYNOX SECURITY. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
